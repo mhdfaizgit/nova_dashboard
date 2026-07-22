@@ -15,7 +15,7 @@ st.caption("Version 4 | Muhammed Faiz K")
 @st.cache_data
 def load_data():
 
-    nova_mart = pd.read_csv(r"C:\Users\Scalefusion admin\OneDrive\Documents\OJT-sem 2 projects\OJT final project sem 2\Project2_NovaMart_Streamlit\data\novamart_clean.csv")
+    nova_mart = pd.read_csv("novamart_clean.csv")
 
     rename_columns = {
         "region_y": "region",
